@@ -315,7 +315,7 @@ func modifyValueByPointer(x *int) {
 }
 
 ```
-
+[К коду](8_varFunc/main.go)
 ----------
 
 ## 8. Завершение
